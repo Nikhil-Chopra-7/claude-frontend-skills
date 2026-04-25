@@ -1,0 +1,80 @@
+############################
+# OS / System
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Node.js / Next.js
+############################
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files (keep only examples)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+############################
+# Package managers
+############################
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+############################
+# IDE / Editors
+############################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################
+# Java / Spring Boot (Kotlin)
+############################
+/target/
+/build/
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+.gradle-cache/
+!gradle/wrapper/gradle-wrapper.jar
+
+############################
+# Logs / temp
+############################
+logs/
+tmp/
+temp/
+
+############################
+# Database / local storage
+############################
+*.sqlite
+*.db
+
+############################
+# Testing
+############################
+jest-cache/
+coverage/
+
+############################
+# Misc
+############################
+.cache/
+.parcel-cache/
